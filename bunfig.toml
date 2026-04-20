@@ -1,0 +1,11 @@
+[install]
+exact = false
+frozen = false
+
+[test]
+root = "./tests"
+timeout = 30000
+coverage = false
+
+[run]
+bun = true

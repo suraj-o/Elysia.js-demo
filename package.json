@@ -1,0 +1,27 @@
+{
+  "name": "ecom-bun",
+  "version": "1.0.0",
+  "description": "E-commerce API — Bun + Elysia MVC/Service/Repository architecture",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage",
+    "db:seed": "bun run src/config/seed.ts",
+    "lint": "bunx @biomejs/biome check src"
+  },
+  "dependencies": {
+    "elysia": "^1.1.0",
+    "@elysiajs/swagger": "^1.1.0",
+    "@elysiajs/jwt": "^1.1.0",
+    "@elysiajs/cors": "^1.1.0",
+    "@elysiajs/bearer": "^1.1.0",
+    "elysia-rate-limit": "^4.0.0",
+    "@elysiajs/static": "^1.1.0"
+  },
+  "devDependencies": {
+    "bun-types": "^1.1.0",
+    "@biomejs/biome": "^1.8.0"
+  }
+}
